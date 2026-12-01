@@ -1,8 +1,8 @@
 class Bigboard < Formula
   desc "Commit activity and contributors across your repositories, in chat and terminal"
   homepage "https://github.com/richhaase/bigboard"
-  url "https://github.com/richhaase/bigboard/archive/refs/tags/v4.0.1.tar.gz"
-  sha256 "b95061be38cf9e499997ca6f8b6c0d28631e9fd78e0c9430ccb6cd92db94cd59"
+  url "https://github.com/richhaase/bigboard/archive/refs/tags/v4.0.2.tar.gz"
+  sha256 "54923ae23da43577c1069d1dd8c7f46e4422193e4d83a109f9cc41b8f0e33090"
   license "MIT"
 
   depends_on "node"
